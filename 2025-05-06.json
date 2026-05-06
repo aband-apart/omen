@@ -1,0 +1,30 @@
+{
+  "defcon_level": 3.4,
+  "signals": [
+    "No new escalation, just ongoing tension",
+    "Oil jittery but not surging",
+    "News cycle slightly quieter — still fragile"
+  ],
+  "tarot": {
+    "card": "The Tower",
+    "orientation": "Reversed",
+    "read": "The collapse already happened. What you're living in now is the aftermath. Reversed Tower is not relief — it's the part where you stand in the rubble and decide what to keep."
+  },
+  "translation": "Still uneasy, but a notch calmer. Holding.",
+  "analysis": [
+    {
+      "headline": "Federal Budget Negotiations",
+      "body": "The continuing resolution posture holds for now, but the coalition is thinner than it looks. Any external shock — a debt rating move, a missed vote — tips this. Watch the Tuesday procedural session."
+    },
+    {
+      "headline": "Global Friction: Strait Tensions",
+      "body": "Shipping reroutes are back. Not a crisis yet, but insurance premiums are moving, which means the market believes it might become one. That's the signal."
+    },
+    {
+      "headline": "Markets",
+      "body": "The S&P held support but the breadth is narrowing. Mag-7 propping the index while the rest of the market quietly deteriorates. Classic late-cycle tell. The vibe is 'everything's fine' — which is when you check your exits."
+    }
+  ],
+  "astro": "Scorpio Full Moon approaching. Squares to Pluto exact by Thursday. If something buried is trying to surface, this week is the week it breaks through. Mercury in Taurus wants facts. The Moon wants the truth beneath the facts.",
+  "generated_at": "2025-05-06 06:00 UTC"
+}

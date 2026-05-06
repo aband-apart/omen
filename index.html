@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OMEN — Daily Vibe Check</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="grain"></div>
+
+  <header>
+    <div class="header-sigil">✦</div>
+    <h1 class="wordmark">OMEN</h1>
+    <p class="subtitle">daily vibe check</p>
+    <div class="date-nav">
+      <button id="prev-day" aria-label="Previous day">&#8592;</button>
+      <span id="current-date-display">—</span>
+      <button id="next-day" aria-label="Next day">&#8594;</button>
+    </div>
+  </header>
+
+  <main id="report-container">
+    <div class="loading-state" id="loading">
+      <span class="loading-glyph">◈</span>
+      <p>reading the signal</p>
+    </div>
+    <div class="error-state hidden" id="error">
+      <span class="error-glyph">◫</span>
+      <p id="error-message">no report for this date.</p>
+    </div>
+
+    <!-- Report sections, hidden until loaded -->
+    <div id="report-body" class="hidden">
+
+      <section class="defcon-section" id="defcon-block">
+        <div class="section-label">vibe check</div>
+        <div class="defcon-display">
+          <span class="defcon-prefix">DEFCON</span>
+          <span class="defcon-level" id="defcon-level">—</span>
+        </div>
+        <div class="defcon-bar-wrap">
+          <div class="defcon-bar" id="defcon-bar"></div>
+        </div>
+      </section>
+
+      <div class="two-col">
+
+        <section class="signals-section">
+          <div class="section-label">signals</div>
+          <ul id="signals-list" class="signals-list"></ul>
+        </section>
+
+        <section class="tarot-section">
+          <div class="section-label">pull</div>
+          <div class="tarot-card" id="tarot-card">
+            <div class="tarot-name" id="tarot-name">—</div>
+            <div class="tarot-orientation" id="tarot-orientation"></div>
+          </div>
+          <p class="tarot-read" id="tarot-read"></p>
+        </section>
+
+      </div>
+
+      <section class="translation-section">
+        <div class="section-label">translation</div>
+        <blockquote id="translation-text"></blockquote>
+      </section>
+
+      <section class="analysis-section" id="analysis-section">
+        <div class="section-label">current affairs</div>
+        <div id="analysis-body" class="analysis-body"></div>
+      </section>
+
+      <section class="astro-section" id="astro-section">
+        <div class="section-label">sky context</div>
+        <p id="astro-body"></p>
+      </section>
+
+      <footer class="report-footer">
+        <span id="report-timestamp"></span>
+        <span class="footer-sigil">✦</span>
+      </footer>
+
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
